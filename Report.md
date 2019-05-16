@@ -10,5 +10,5 @@ The project makes use of buttons and LEDs to indicate and interact with the user
 
 Doing sit-ups is something a lot of people typically do not look forward to.  With this system they are able to challenge themselves to better their previous scores and push themselves to do more reps.  If this system were to be further developed, it would be nice to have a screen to see results without having to refer to the serial monitor.  Also it would be nice to have some type of distance sensor to interact with instead of buttons.  This would allow the user to just have to get close to the sensor instead of having to push it.  The video below demonstrates the system through a few different types of attempts.
 
-
+[Demonstration](https://youtu.be/nmKXInDZ9xQ)
 
